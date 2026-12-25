@@ -239,13 +239,13 @@ export function PortfolioApp() {
             </div>
 
 
-            <h1 className="font-serif text-[2rem] font-semibold leading-tight tracking-tight text-[var(--text)] sm:text-[1.25rem]">
+            <h1 className="font-serif text-[38px] mb- font-semibold leading-tight tracking-tight text-[var(--text)] sm:text-[2.25rem]">
               {TEACHER_PROFILE.name}
             </h1>
             {/* <p className="mt-1.5 text-sm font-medium text-[var(--accent)] sm:text-[15px]">
               {TEACHER_PROFILE.role}
             </p> */}
-            <p className="-mt-1 max-w-[42ch] text-sm leading-relaxed text-[var(--text-secondary)] sm:text-[15px]">
+            <p className="mt-1 max-w-[42ch] text-xs leading-relaxed text-[var(--text-secondary)] sm:text-[15px]">
               “{TEACHER_PROFILE.tagline}”
             </p>
 
