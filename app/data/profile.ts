@@ -1,4 +1,9 @@
-export type LinkCategory = "featured" | "belajar" | "resource" | "media" | "profil";
+export type LinkCategory =
+  | "featured"
+  | "belajar"
+  | "resource"
+  | "media"
+  | "profil";
 
 export type IconName =
   | "whatsapp"
@@ -83,13 +88,12 @@ export const TEACHER_PROFILE = {
   ],
   bio: "Saya percaya setiap siswa mampu menyukai matematika jika dijelaskan dengan visual yang tepat, alur logika yang jernih, dan contoh dari kehidupan sehari-hari.",
   links: [
-
     {
       id: "video-pembahasan",
       formulaIndex: "f₂",
       title: "Video Pembahasan & Trik Konsep",
       subtitle: "Penjelasan visual langkah demi langkah di YouTube",
-      url: "https://youtube.com",
+      url: "https://youtube.com/@yuanitaanggraeni8006",
       icon: "youtube",
       external: true,
     },
@@ -176,25 +180,25 @@ export const TEACHER_PROFILE = {
   experience: [
     {
       period: "2022 — Sekarang",
-      role: "Guru Matematika SMA & Pembina OSN",
+      role: "Guru Matematika",
       place: "SMA Negeri 1 Metro",
       note: "",
     },
     {
       period: "2023 — Sekarang",
-      role: "Guru Matematika SD, SMP & SMA",
+      role: "Guru Matematika",
       place: "AFM BIMBEL",
       note: "",
     },
     {
       period: "2014 — 2022",
-      role: "Guru Matematika SMA",
+      role: "Guru Matematika",
       place: "SMA Muhammadiyah 2 Metro",
       note: "",
     },
     {
       period: "2014 — 2019",
-      role: "Pengajar Matematika SD, SMP & SMA",
+      role: "Guru Matematika SD, SMP & SMA",
       place: "PRIMAGAMA METRO",
       note: "",
     },
